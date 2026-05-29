@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý kho</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { background-color: #fcfaf8; font-family: sans-serif; }
+        .header-bg { background-color: #4a2c1f; }
+        .text-brown { color: #4a2c1f; }
+        .bg-btn-red { border-color: #a7282e; color: #a7282e; }
+        .bg-light-yellow { background-color: #fef5e7; }
+        .bg-light-red { background-color: #fdeceb; }
+        .text-icon-red { color: #d63c43; }
+        .text-icon-yellow { color: #b0813e; }
+    </style>
+</head>
+<body class="flex justify-center h-screen bg-gray-200">
+
+    <div class="w-full max-w-md bg-white h-full relative flex flex-col shadow-xl overflow-hidden" style="background-color: #fcfaf8;">
+        
+        <div class="header-bg text-white px-4 py-4 flex items-center justify-between pb-6 pt-12 rounded-b-3xl">
+            <i class="fa-solid fa-bars text-xl"></i>
+            <h1 class="text-lg font-semibold flex items-center gap-2">Quản lý kho <i class="fa-solid fa-mug-hot"></i></h1>
+            <div class="w-5"></div> </div>
+
+        <div class="px-4 -mt-4 relative z-10 flex gap-2">
+            <div class="flex-1 bg-white flex items-center px-4 py-3 rounded-2xl shadow-sm border border-gray-100">
+                <i class="fa-solid fa-magnifying-glass text-gray-400 mr-2"></i>
+                <input type="text" placeholder="Tìm nguyên liệu..." class="outline-none w-full text-sm text-gray-600 bg-transparent">
+            </div>
+            <button class="bg-white p-3 rounded-2xl shadow-sm border border-gray-100">
+                <i class="fa-solid fa-sliders text-gray-500"></i>
+            </button>
+        </div>
+
+        <div class="flex gap-4 px-4 mt-6">
+            <button class="flex-1 py-3 border bg-btn-red rounded-xl font-medium flex items-center justify-center gap-2 text-sm bg-white">
+                <i class="fa-solid fa-arrow-down"></i> Nhập kho
+            </button>
+            <button class="flex-1 py-3 border bg-btn-red rounded-xl font-medium flex items-center justify-center gap-2 text-sm bg-white">
+                <i class="fa-solid fa-arrow-up"></i> Xuất kho
+            </button>
+        </div>
+
+        <div class="flex-1 overflow-y-auto px-4 mt-6 pb-24">
+            <h2 class="text-brown font-semibold mb-4">Danh sách nguyên liệu</h2>
+
+            <div class="bg-white p-3 rounded-2xl flex items-center shadow-sm mb-3 border border-gray-50">
+                <div class="w-12 h-12 bg-orange-50 rounded-full flex items-center justify-center mr-4">
+                </div>
+                <div class="flex-1">
+                    <h3 class="font-semibold text-gray-800 text-sm">Cà phê hạt</h3>
+                    <p class="text-xs text-gray-500 mt-1">Đơn vị: kg</p>
+                </div>
+                <div class="text-center mr-4">
+                    <p class="font-bold text-gray-800">15</p>
+                    <p class="text-xs text-gray-500">kg</p>
+                </div>
+                <div class="flex gap-2">
+                    <button class="w-8 h-8 rounded-lg bg-light-yellow flex items-center justify-center">
+                        <i class="fa-solid fa-pen text-icon-yellow text-xs"></i>
+                    </button>
+                    <button class="w-8 h-8 rounded-lg bg-light-red flex items-center justify-center">
+                        <i class="fa-solid fa-trash text-icon-red text-xs"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-white p-3 rounded-2xl flex items-center shadow-sm mb-3 border border-gray-50">
+                <div class="w-12 h-12 bg-blue-50 rounded-full flex items-center justify-center mr-4">
+                </div>
+                <div class="flex-1">
+                    <h3 class="font-semibold text-gray-800 text-sm">Sữa tươi</h3>
+                    <p class="text-xs text-gray-500 mt-1">Đơn vị: lít</p>
+                </div>
+                <div class="text-center mr-4">
+                    <p class="font-bold text-gray-800">48</p>
+                    <p class="text-xs text-gray-500">lít</p>
+                </div>
+                <div class="flex gap-2">
+                    <button class="w-8 h-8 rounded-lg bg-light-yellow flex items-center justify-center">
+                        <i class="fa-solid fa-pen text-icon-yellow text-xs"></i>
+                    </button>
+                    <button class="w-8 h-8 rounded-lg bg-light-red flex items-center justify-center">
+                        <i class="fa-solid fa-trash text-icon-red text-xs"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="bg-white p-3 rounded-2xl flex items-center shadow-sm mb-3 border border-gray-50">
+                <div class="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center mr-4">
+                </div>
+                <div class="flex-1">
+                    <h3 class="font-semibold text-gray-800 text-sm">Đường</h3>
+                    <p class="text-xs text-gray-500 mt-1">Đơn vị: kg</p>
+                </div>
+                <div class="text-center mr-4">
+                    <p class="font-bold text-gray-800">30</p>
+                    <p class="text-xs text-gray-500">kg</p>
+                </div>
+                <div class="flex gap-2">
+                    <button class="w-8 h-8 rounded-lg bg-light-yellow flex items-center justify-center">
+                        <i class="fa-solid fa-pen text-icon-yellow text-xs"></i>
+                    </button>
+                    <button class="w-8 h-8 rounded-lg bg-light-red flex items-center justify-center">
+                        <i class="fa-solid fa-trash text-icon-red text-xs"></i>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="absolute bottom-0 w-full bg-white flex justify-around py-3 border-t border-gray-100 pb-6">
+            <button class="flex flex-col items-center text-gray-400">
+                <i class="fa-solid fa-mug-saucer text-xl mb-1"></i>
+                <span class="text-[10px]">Bán hàng</span>
+            </button>
+            <button class="flex flex-col items-center text-brown">
+                <i class="fa-solid fa-box text-xl mb-1"></i>
+                <span class="text-[10px] font-bold border-b-2 border-brown pb-1">Kho</span>
+            </button>
+            <button class="flex flex-col items-center text-gray-400">
+                <i class="fa-regular fa-clipboard text-xl mb-1"></i>
+                <span class="text-[10px]">Đơn hàng</span>
+            </button>
+            <button class="flex flex-col items-center text-gray-400">
+                <i class="fa-solid fa-gear text-xl mb-1"></i>
+                <span class="text-[10px]">Cài đặt</span>
+            </button>
+        </div>
+
+    </div>
+</body>
+</html>
